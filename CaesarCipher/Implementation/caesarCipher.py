@@ -85,7 +85,7 @@ def brute_force(ciphertext):
     參數 (Args):
         ciphertext (str): 欲破解的密文 / the ciphertext to crack
     """
-    print("\n--- 暴力破解結果 (Brute-force Results) ---")
+    print("\n--- 暴力破解結果 / Brute-force Results ---")
     for shift in range(26):
         plain = decrypt(ciphertext, shift)
         print(f"位移 (Shift) {shift:2d}: {plain}")
@@ -126,14 +126,14 @@ def main():
             plaintext = input("請輸入明文 / Enter plaintext: ")
             shift = get_shift()
             ciphertext = encrypt(plaintext, shift)
-            print(f"密文 (Ciphertext): {ciphertext}\n")
+            print(f"密文 / Ciphertext: {ciphertext}\n")
             
         elif choice == '2':
             # 解密 / Decrypt
             ciphertext = input("請輸入密文 / Enter ciphertext: ")
             shift = get_shift()
             plaintext = decrypt(ciphertext, shift)
-            print(f"明文 (Plaintext): {plaintext}\n")
+            print(f"明文 / Plaintext: {plaintext}\n")
             
         elif choice == '3':
             # 暴力破解 / Brute-force
@@ -142,7 +142,7 @@ def main():
             
         elif choice == '4':
             # 離開 / Exit
-            print("再見 (Goodbye)!")
+            print("再見 Goodbye!")
             sys.exit(0)
         else:
             print("[錯誤/Error] 請輸入 1, 2, 3 或 4 / Please enter 1, 2, 3 or 4.")
